@@ -78,7 +78,20 @@
 
 ## Job stories:
 
-* Als een rap-liefhebber, wil ik iemand zijn beste bar of favoriete bar zien en/of horen, zodat ik met een mede-fan kan matchen of als fan kan matchen.
-* Als een rap-liefhebber, wil ik met iemand kunnen matchen in de buurt, zodat ik niet te ver hoef te reizen.
-* Als een rap-liefhebber, wil ik kunnen zien waar iemand zowel naar luistert, zodat je meer te weten komt over elkaars muzieksmaak.
-* Als stakeholder, wil ik mensen een goed/veilig gevoel geven bij onze datingsite, zodat mensen de site zullen gebruiken.
+🇳🇱 Wat verwachten de gebruikers en stakeholders van de website?
+* **Als** een rap-liefhebber, **wil** ik iemand zijn beste bar of favoriete bar zien en/of horen, **zodat** ik met een mede-fan kan matchen of als fan kan matchen.
+* **Als** een rap-liefhebber, **wil** ik met iemand kunnen matchen in de buurt, **zodat** ik niet te ver hoef te reizen.
+* **Als** een rap-liefhebber, **wil** ik kunnen zien waar iemand zowel naar luistert, **zodat** je meer te weten komt over elkaars muzieksmaak.
+
+* **Als** stakeholder, **wil** ik mensen een goed/veilig gevoel geven bij onze datingsite, **zodat** mensen de site zullen gebruiken.
+* **Als** stakeholder, **wil** ik mensen laten weten hoe geslaagd onze website is, **zodat** mensen de site zullen gebruiken.
+
+🇬🇧 What do the users and stakeholders expect from the website?
+* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
+* **As** a rap lover, I **want** to match with someone neaby, **so** I won't have to travel that far.
+* **As** a rap lover, I **want** to be able to see what people listen to, **so** I will get to know more about someones music taste.
+
+* **As** a stakeholder, I **want** to offer a secure website and give people the feeling it's secure, **so** people will use the website.
+* **As** a stakeholder, I **want** to show people how many times we offered a succeeding relationship, **so** people will use the website.
+
+
