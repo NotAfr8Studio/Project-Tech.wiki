@@ -18,4 +18,21 @@ Summarize of different dating sites online
 * Likes (for example by swiping).
 * Pluspunten over de datingsite zelf.
 
+## Define user search:
+
+🇳🇱
+* Man // Vrouwen
+* Man // Mannen
+* Vrouw // Vrouwen
+* Man // Mannen, Vrouwen
+* Vrouw // Manne, Vrouwen
+* Artiest meets artiest (start van een duo, feature of zakenrelatie)
+
+🇬🇧
+* Man // Woman
+* Man // Men
+* Woman // Women
+* Man // Men, Women
+* Woman // Men, Women
+* Artist meets artist (start of a duo, feature or businessrelation)
 
