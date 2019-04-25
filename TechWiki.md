@@ -96,5 +96,5 @@
 
 ## Moodboard
 
-Pinterest (https://nl.pinterest.com/mikev0696/dating/)
+[Pinterest] (https://nl.pinterest.com/mikev0696/dating/)
 
