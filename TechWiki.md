@@ -78,6 +78,11 @@
 
 ## Job stories feature aimed:
 
+🇳🇱Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker van de ander zijn muzieksmaak afweten. (Connect muziek-applicatie, like albums/artiesten)
+🇳🇱Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan
+🇳🇱Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan
+🇳🇱Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan
+🇳🇱Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan
 
 ## Job stories website aimed:
 
@@ -100,4 +105,3 @@
 ## Moodboard
 
 https://nl.pinterest.com/mikev0696/dating/
-
