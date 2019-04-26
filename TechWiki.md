@@ -79,10 +79,10 @@
 ## Job stories feature aimed:
 
 * Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker van de ander zijn muzieksmaak afweten. (Connect muziek-applicatie, like albums/artiesten)
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan // rap-genre(s) luisteren
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan // favo artiest
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan // favo album
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan // beste line (zelf of ander)
+* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker met iemand matchen die naar dezelfde rap-genres luistert.
+* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker weten wat de ander zijn favoriete artiest is.
+* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker weten wat de ander zijn favoriete album is.
+* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt hij iemands favoriete of beste bar zien.
 
 ## Job stories website aimed:
 
