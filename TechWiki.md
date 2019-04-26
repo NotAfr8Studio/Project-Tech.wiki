@@ -76,7 +76,10 @@
 * Poking
 * Create a playlist for your match
 
-## Job stories:
+## Job stories feature aimed:
+
+
+## Job stories website aimed:
 
 🇳🇱 Wat verwachten de gebruikers en stakeholders van de website?
 * **Als** een rap-liefhebber, **wil** ik iemand zijn beste bar of favoriete bar zien en/of horen, **zodat** ik met een mede-fan kan matchen of als fan kan matchen.
