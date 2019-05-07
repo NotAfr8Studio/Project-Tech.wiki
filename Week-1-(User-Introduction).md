@@ -78,11 +78,19 @@
 
 ## Job stories feature aimed:
 
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker van de ander zijn muzieksmaak afweten. (Connect muziek-applicatie, like albums/artiesten)
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker met iemand matchen die naar dezelfde rap-genres luistert.
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker weten wat de ander zijn favoriete artiest is.
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt de gebruiker weten wat de ander zijn favoriete album is.
-* Wanneer een rap-liefhebber, wilt matchen met soortgelijke mensen, dan wilt hij iemands favoriete of beste bar zien.
+🇳🇱Hoe zal een feature de verwachtingen van een rap-liefhebber kunnen voldoen?
+* **Wanneer** een rap-liefhebber, **wilt** matchen met soortgelijke mensen, **dan** wilt de gebruiker van de ander zijn muzieksmaak afweten. (Connect muziek-applicatie, like albums/artiesten)
+* **Wanneer** een rap-liefhebber, **wilt** matchen met soortgelijke mensen, **dan** wilt de gebruiker met iemand matchen die naar dezelfde rap-genres luistert.
+* **Wanneer** een rap-liefhebber, **wilt** matchen met soortgelijke mensen, **dan** wilt de gebruiker weten wat de ander zijn favoriete artiest is.
+* **Wanneer** een rap-liefhebber, **wilt** matchen met soortgelijke mensen, **dan** wilt de gebruiker weten wat de ander zijn favoriete album is.
+* **Wanneer** een rap-liefhebber, **wilt** matchen met soortgelijke mensen, **dan** wilt hij iemands favoriete of beste bar zien.
+
+🇬🇧How can a feature secure the expectations of the user?
+* **As** a rap lover, I **want** to match with similar people, **so** the user wants to know about others their music interests. (Connect music-applications, like albums/artists)
+* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
+* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
+* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
+* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
 
 ## Job stories website aimed:
 
