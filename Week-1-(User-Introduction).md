@@ -87,10 +87,12 @@
 
 🇬🇧How can a feature secure the expectations of the user?
 * **As** a rap lover, I **want** to match with similar people, **so** the user wants to know about others their music interests. (Connect music-applications, like albums/artists)
-* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
-* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
-* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
-* **As** a rap lover, I **want** to be able to listen and/or hear someones best or favorite bar, **so** I can match with a fellow fan or become a fan.
+* **As** a rap lover, I **want** to match with similar people, **so** the user wants to know other people their favorite rap-genres.
+* **As** a rap lover, I **want** to match with similar people, **so** the user needs to see someone's favorite artist.
+* **As** a rap lover, I **want** to match with similar people, **so** the user needs to see someone's favorite album.
+* **As** a rap lover, I **want** to match with similar people, **so** the user wants to see someone's favorite or own bar.
+
+![Apple Music Intro](http://resolve.co.uk/assets/images/Blog%20Images/contentImages/imagefile858.jpg)
 
 ## Job stories website aimed:
 
