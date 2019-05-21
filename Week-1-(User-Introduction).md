@@ -93,6 +93,7 @@
 * **As** a rap lover, I **want** to match with similar people, **so** the user wants to see someone's favorite or own bar.
 
 ![Apple Music Intro](http://resolve.co.uk/assets/images/Blog%20Images/contentImages/imagefile858.jpg)
+![Apple Music Mobile Intro](https://photos2.insidercdn.com/gallery/13411-8116-13215-7789-150610-For_You-l-l.jpg)
 
 ## Job stories website aimed:
 
