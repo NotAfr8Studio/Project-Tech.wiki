@@ -46,6 +46,6 @@ Has the same effects as the Bracket Pair Colorizer, it helps you to see what is 
 
 ## Terminal
 
-I've changed my dotfiles which you can find here:
+![Image of my terminal](https://nl.pinterest.com/pin/592997475916211022)
+I've changed my dotfiles and my prompt a bit, I'm also thinking about creating a fun echo when opening the terminal.
 
-I changed my prompt a bit, I'm also thinking about creating a fun echo when opening the terminal.
