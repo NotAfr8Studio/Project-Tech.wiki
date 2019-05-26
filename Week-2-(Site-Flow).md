@@ -8,7 +8,7 @@ This means I'll have to work on a page where people can show what their interest
 
 The following pages are the decisive pages for my feature. Your favorite genres need to be seen in your profile, you will need to adjust your settings and in this case your favorite rap genres. From the settings page you can go on to adjusting your preferences.
 
-![image sitemap](https://imgur.com/a/dM4TSsg)
+![image sitemap](https://i.pinimg.com/564x/93/7d/e7/937de7c552d36eb8ecec2b3b23fb9172.jpg)
 
 ## Usability test
 
