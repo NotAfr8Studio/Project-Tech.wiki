@@ -2,6 +2,7 @@
 
 I decided to work on this feature coming from my job stories:
 > As a rap lover, I want to match with similar people, so the user wants to know other people their favorite rap-genres.
+
 This means I'll have to work on a page where people can show what their interests are.
 
 ## Sitemap
@@ -12,3 +13,12 @@ The following pages are the decisive pages for my feature. Your favorite genres 
 
 ## Usability test
 
+### Goals
+
+### User assumptions
+
+### Research Questions
+
+### Execution
+
+### Analyzation
