@@ -1,6 +1,6 @@
 # Introduction
 
-I decided to work on this feature coming from my job stories:
+I decided to work on this feature coming from my job story:
 > As a rap lover, I want to match with similar people, so the user wants to know other people their favorite rap-genres.
 
 This means I'll have to work on a page where people can show what their interests are.
