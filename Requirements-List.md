@@ -1,16 +1,17 @@
 # MoSCoW
 
 ## Must have
-* ... A way for people to add their favorite music genres.
-* ... A way to reset your settings.
+* ... a way for people to add their favorite music genres.
+* ... a way to reset your settings.
 
 ## Should have
-* ... A way to like or superlike a genre.
+* ... a way to like or superlike a genre.
 
 
 ## Could have
-* ... Floating bubbles like in Apple Music.
+* ... floating bubbles like in Apple Music.
+* ... representative artists showing up in the background while liking a genre
 
 ## Won't have
-* ... Artist added to the genres.
-* ... An article explaining genres.
+* ... artist added to the genres.
+* ... an article explaining genres.
