@@ -44,6 +44,16 @@ Easy recognisable icons will ease and better the workflow, it also looks nice!
 ### Rainbow Brackets
 Has the same effects as the Bracket Pair Colorizer, it helps you to see what is going on faster and better.
 
+## Linters
+**JS**
+* JShint
+
+**HTML**
+* HTMLHint
+
+**CSS**
+* stylelint
+
 ## Terminal
 
 ![Image of my terminal](https://i.pinimg.com/564x/fb/aa/f9/fbaaf99fe5e1b2d3e5d05b316fb23847.jpg)
