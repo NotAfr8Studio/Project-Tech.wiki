@@ -31,6 +31,6 @@ brew command not found
 ## -bash: npm: command not found
 
 * [Solution](https://stackoverflow.com/questions/32749549/npm-command-not-found-after-installing-node/37633932)
-* Uninstall Node via brew: > brew uninstall node 
+* Uninstall Node via brew: `brew uninstall node` 
 * Then download Node from https://nodejs.org/en/download/ and install.
 
