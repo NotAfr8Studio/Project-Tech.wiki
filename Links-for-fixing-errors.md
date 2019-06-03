@@ -23,3 +23,14 @@ brew command not found
 * > defaults write com.apple.finder AppleShowAllFiles YES
 * > Then restart your Finder by holding down Option and control- or right-clicking on the Finder's icon in your Dock and choosing Relaunch Finder. 
 * To revert this behavior, simply change the YES to NO in that defaults command.
+
+
+***
+
+
+## -bash: npm: command not found
+
+* [Solution](https://stackoverflow.com/questions/32749549/npm-command-not-found-after-installing-node/37633932)
+* Uninstall Node via brew: > brew uninstall node 
+* Then download Node from https://nodejs.org/en/download/ and install.
+
